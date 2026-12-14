@@ -23,6 +23,9 @@
 5. Выставите шрифт `Gadugi` в настройках.
 6. Профит!
 
+## Если не происходит запуск эмулятора локализации
+В `tools\no_locale` есть reko932.dll и patch_menu.exe. Переместите их в корень и запустите patch_menu.exe.
+
 
 # Инструкция по сборке перевода Reconquista
 
@@ -133,3 +136,23 @@
    ```
    *(Утилита полностью автономна, написана на Rust и не требует Python или каких-либо установленных библиотек).*
 2. Программа автоматически создаст резервную копию `レコンキスタ.exe.bak` и мгновенно пропатчит меню в `レコンキスタ.exe`.
+
+---
+
+# Licenses, Credits & Disclaimers
+
+## Original Game
+
+**Reconquista (レコンキスタ)** is a visual novel by **Cotton Soft (コットンソフト)**. This patch is for the original 2007 Windows release (Majiro Script Engine). Rights to the original script, characters, artwork, music, voice recordings, and game code belong to their respective rights holders.
+
+## Build Credits
+
+- **MajiroTools** ([MajiroTools](https://github.com/AtomCrafty/MajiroTools)) by AtomCrafty — used to disassemble and reassemble `.mjo` script files.
+- **UniversalInjectorFramework** ([UniversalInjectorFramework](https://github.com/AtomCrafty/UniversalInjectorFramework)) by AtomCrafty (MIT License) — `winmm.dll` font/charset and encoding hook.
+- **GARbro** ([GARbro](https://github.com/morkt/GARbro)) by morkt (MIT License) — used to extract and pack Majiro `.arc` archives.
+- **Locale Emulator** (`LoaderDll.dll`, `LocaleEmulator.dll`) by xupefei ([Locale-Emulator](https://github.com/xupefei/Locale-Emulator)), distributed under the GNU Lesser General Public License v3.0 (LGPL-3.0).
+- **Noto Serif JP** (`NotoSerifJP-VariableFont_wght.ttf`) from [Noto CJK](https://github.com/notofonts/noto-cjk), distributed under the [SIL Open Font License 1.1](https://github.com/notofonts/noto-cjk/blob/main/Serif/LICENSE).
+
+## Fan Patch Disclaimer
+
+This is a free, unofficial fan translation patch. It requires an installed copy of the original game. The patch grants no rights to the original game materials.
